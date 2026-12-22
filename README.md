@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/MShokrDev/tamrin-releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/MShokrDev/tamrin-releases?style=for-the-badge&color=1A56FF&label=%D8%A2%D8%AE%D8%B1%20%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1" alt="آخر إصدار">
+    <img src="https://img.shields.io/github/v/release/MShokrDev/tamrin-releases?style=for-the-badge&color=1A56FF" alt="آخر إصدار">
   </a>
 </p>
 
@@ -46,7 +46,7 @@
 
 <p align="center">
   <a href="https://github.com/MShokrDev/tamrin-releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/MShokrDev/tamrin-releases?style=for-the-badge&color=1A56FF&label=%D8%AA%D8%AD%D9%85%D9%8A%D9%84%20%D8%A2%D8%AE%D8%B1%20%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1" alt="تحميل آخر إصدار">
+    <img src="https://img.shields.io/github/v/release/MShokrDev/tamrin-releases?style=for-the-badge&color=1A56FF&label=APK" alt="تحميل آخر إصدار">
   </a>
 </p>
 
