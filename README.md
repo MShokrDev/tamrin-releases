@@ -5,8 +5,8 @@
 <h2 dir="rtl" align="right">أحدث نسخة</h2>
 
 <p dir="rtl" align="right">
-  <b>2.17.64</b> ·
-  <a href="https://github.com/MShokrDev/tamrin-releases/releases/download/v2.17.64/tamrin-2.17.64.apk">تحميل الـAPK مباشرة</a> ·
+  <b>2.17.66</b> ·
+  <a href="https://github.com/MShokrDev/tamrin-releases/releases/download/v2.17.66/tamrin-2.17.66.apk">تحميل الـAPK مباشرة</a> ·
   <a href="https://github.com/MShokrDev/tamrin-releases/releases">كل النسخ</a>
 </p>
 
