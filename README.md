@@ -43,8 +43,9 @@
 
 <p align="center">
   <img src="docs/screenshots/07-backup.png" width="240" alt="النسخ الاحتياطي">
+  <img src="docs/screenshots/08-signin-failed.png" width="240" alt="مقدرناش نكمل تسجيل الدخول">
 </p>
-<p dir="rtl" align="center">النسخ الاحتياطي على جوجل درايف</p>
+<p dir="rtl" align="center">النسخ الاحتياطي · «مقدرناش نكمل تسجيل الدخول» — جرّب تاني</p>
 
 <h2 dir="rtl" align="right">الخصوصية</h2>
 
