@@ -1,61 +1,49 @@
-<p align="center">
-  <img src="assets/header.png" alt="تمريني" width="760">
+<h1 dir="rtl" align="right">تمريني</h1>
+
+<p dir="rtl" align="right">تطبيق جيم عربي يعمل بدون إنترنت: خطط يومية، ومكتبة تمارين، وتسجيل للأوزان.</p>
+
+<h2 dir="rtl" align="right">أحدث نسخة</h2>
+
+<p dir="rtl" align="right">
+  <b>2.17.51</b> ·
+  <a href="https://github.com/MShokrDev/tamrin-releases/releases/download/v2.17.51/tamrin-2.17.51.apk">تحميل الـAPK مباشرة</a> ·
+  <a href="https://github.com/MShokrDev/tamrin-releases/releases">كل النسخ</a>
 </p>
 
-<h1 align="center">تمريني</h1>
+<h2 dir="rtl" align="right">المميزات</h2>
 
-<p align="center">تطبيق جيم أوفلاين بالعربي: خطط، تمارين، أوزان، ومؤقت راحة.</p>
+<ul dir="rtl" align="right">
+  <li>خطط لكل يوم: تختار اليوم والموعد وترتب التمارين، والتطبيق ينبهك قبل الموعد.</li>
+  <li>٥٦٦ تمرين بالصور، مرتبة بالعضلة وبالأداة، مع بحث وفلتر.</li>
+  <li>تسخين واسترتشات وكارديو في قسم لوحده.</li>
+  <li>مؤقت راحة بين المجموعات.</li>
+  <li>تسجيل الوزن لكل مجموعة، وبيتحفظ لكل تمرين فمش بتكتبه كل مرة.</li>
+  <li>نسخ احتياطي على جوجل درايف، واسترجاع تختار فيه اللي يرجع.</li>
+</ul>
 
-<p align="center">
-  <a href="https://github.com/MShokrDev/tamrin-releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/MShokrDev/tamrin-releases?style=for-the-badge&color=1A56FF" alt="آخر إصدار">
-  </a>
-</p>
-
-<div dir="rtl">
-
-## عن التطبيق
-
-تمريني تطبيق تمرين شخصي، عربي بالكامل ومن اليمين إلى اليسار، يعمل بدون إنترنت، وكل بياناتك محفوظة على جهازك.
-
-## المميزات
-
-- **٤٩٣ تمرين** في المكتبة، مرتبة بالعضلة وبالأداة، مع بحث وفلتر، وقسم للتسخين والاسترتشات والكارديو.
-- **خطط**: تكتب اسم الخطة، وتختار اليوم والموعد، وترتب التمارين، والتطبيق ينبهك قبل الموعد.
-- **تشغيل التمرين**: مجموعات وتكرارات، ووزن لكل مجموعة بيتحفظ لكل تمرين فمش بتكتبه كل مرة، ومؤقت راحة، ونغمة مع كل مجموعة.
-- **رسم الحركة**: ثلاث ستايلات — صور التمارين، أو رسم بالكود، أو صور متحركة، وتختار اللي يريحك.
-- **تصدير واستيراد الخطط**: خططك تتحفظ في ملف، وترجعها على أي جهاز.
-- **تحديث من داخل التطبيق**: يتحقق من وجود نسخة جديدة وينزلها من غير ما تفتح المتصفح.
-- **بدون إنترنت وبدون حساب**: لا يحتاج تسجيل دخول، ولا يرسل بياناتك لأي مكان.
-- واجهة داكنة مريحة للعين، ومقاساتها مضبوطة على كل الشاشات.
-
-## صور من التطبيق
+<h2 dir="rtl" align="right">صور من التطبيق</h2>
 
 <p align="center">
-  <img src="assets/screenshots/01.png" alt="التمارين: التسخين والاسترتشات والكارديو، والبحث والفلاتر، وشجرة العضلات" width="190">
-  <img src="assets/screenshots/02.png" alt="عضلة الصدر وأقسامها" width="190">
-  <img src="assets/screenshots/03.png" alt="تمرين مفتوح: الصورة والوزن ومؤقت الراحة" width="190">
+  <img src="docs/screenshots/01-plans.png" width="240" alt="خططي">
+  <img src="docs/screenshots/02-library.png" width="240" alt="مكتبة التمارين">
 </p>
-<p align="center">
-  <img src="assets/screenshots/04.png" alt="خططي" width="190">
-  <img src="assets/screenshots/05.png" alt="الإعدادات" width="190">
-  <img src="assets/screenshots/06.png" alt="قسم مقسّم بالمعدات" width="190">
-</p>
-
-## التنزيل
+<p dir="rtl" align="center">خططي · مكتبة التمارين</p>
 
 <p align="center">
-  <a href="https://github.com/MShokrDev/tamrin-releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/MShokrDev/tamrin-releases?style=for-the-badge&color=1A56FF&label=APK" alt="تحميل آخر إصدار">
-  </a>
+  <img src="docs/screenshots/03-settings.png" width="240" alt="الإعدادات">
+  <img src="docs/screenshots/04-backup.png" width="240" alt="النسخ الاحتياطي">
 </p>
+<p dir="rtl" align="center">الإعدادات · النسخ الاحتياطي على جوجل درايف</p>
 
-- نزّل ملف `tamrin-X.Y.Z.apk` من [آخر إصدار](https://github.com/MShokrDev/tamrin-releases/releases/latest)، ثم افتحه واسمح بالتثبيت من هذا المصدر.
-- التثبيت يستبدل النسخة القديمة، وتبقى خططك وبياناتك كما هي.
-- يعمل على أندرويد ٧ (7.0) وأحدث.
+<p align="center">
+  <img src="docs/screenshots/05-restore.png" width="240" alt="الاسترجاع الانتقائي">
+  <img src="docs/screenshots/06-plan-start.png" width="240" alt="بداية الخطة">
+</p>
+<p dir="rtl" align="center">الاسترجاع الانتقائي · بداية الخطة</p>
 
-## الإصدارات
+<h2 dir="rtl" align="right">الخصوصية</h2>
 
-كل نسخة لها صفحة إصدار فيها ملف الـ APK وقائمة التغييرات. [كل الإصدارات](https://github.com/MShokrDev/tamrin-releases/releases)
-
-</div>
+<p dir="rtl" align="right">
+  التطبيق بيشتغل على جهازك، وبياناتك مش بتترفع لأي مكان غير نسختك على حسابك في جوجل درايف لو فعّلتها.
+  التفاصيل في <a href="PRIVACY.md">سياسة الخصوصية</a>.
+</p>
