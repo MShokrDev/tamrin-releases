@@ -5,8 +5,8 @@
 <h2 dir="rtl" align="right">أحدث نسخة</h2>
 
 <p dir="rtl" align="right">
-  <b>2.17.51</b> ·
-  <a href="https://github.com/MShokrDev/tamrin-releases/releases/download/v2.17.51/tamrin-2.17.51.apk">تحميل الـAPK مباشرة</a> ·
+  <b>2.17.53</b> ·
+  <a href="https://github.com/MShokrDev/tamrin-releases/releases/download/v2.17.53/tamrin-2.17.53.apk">تحميل الـAPK مباشرة</a> ·
   <a href="https://github.com/MShokrDev/tamrin-releases/releases">كل النسخ</a>
 </p>
 
@@ -31,15 +31,20 @@
 
 <p align="center">
   <img src="docs/screenshots/03-settings.png" width="240" alt="الإعدادات">
-  <img src="docs/screenshots/04-backup.png" width="240" alt="النسخ الاحتياطي">
+  <img src="docs/screenshots/04-restore.png" width="240" alt="الاسترجاع الانتقائي">
 </p>
-<p dir="rtl" align="center">الإعدادات · النسخ الاحتياطي على جوجل درايف</p>
+<p dir="rtl" align="center">الإعدادات · الاسترجاع الانتقائي</p>
 
 <p align="center">
-  <img src="docs/screenshots/05-restore.png" width="240" alt="الاسترجاع الانتقائي">
-  <img src="docs/screenshots/06-plan-start.png" width="240" alt="بداية الخطة">
+  <img src="docs/screenshots/05-plan-start.png" width="240" alt="بداية الخطة">
+  <img src="docs/screenshots/06-about.png" width="240" alt="عن التطبيق">
 </p>
-<p dir="rtl" align="center">الاسترجاع الانتقائي · بداية الخطة</p>
+<p dir="rtl" align="center">بداية الخطة · عن التطبيق</p>
+
+<p align="center">
+  <img src="docs/screenshots/07-backup.png" width="240" alt="النسخ الاحتياطي">
+</p>
+<p dir="rtl" align="center">النسخ الاحتياطي على جوجل درايف</p>
 
 <h2 dir="rtl" align="right">الخصوصية</h2>
 
