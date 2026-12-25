@@ -31,21 +31,21 @@
 
 <p align="center">
   <img src="docs/screenshots/03-settings.png" width="240" alt="الإعدادات">
-  <img src="docs/screenshots/04-restore.png" width="240" alt="الاسترجاع الانتقائي">
+  <img src="docs/screenshots/04-backup-out.png" width="240" alt="النسخ الاحتياطي — مش مسجل">
 </p>
-<p dir="rtl" align="center">الإعدادات · الاسترجاع الانتقائي</p>
+<p dir="rtl" align="center">الإعدادات · النسخ الاحتياطي (مش مسجل)</p>
 
 <p align="center">
-  <img src="docs/screenshots/05-plan-start.png" width="240" alt="بداية الخطة">
-  <img src="docs/screenshots/06-about.png" width="240" alt="عن التطبيق">
+  <img src="docs/screenshots/05-backup-in.png" width="240" alt="النسخ الاحتياطي — مسجل">
+  <img src="docs/screenshots/06-restore.png" width="240" alt="الاسترجاع الانتقائي">
+</p>
+<p dir="rtl" align="center">النسخ الاحتياطي (مسجل) · الاسترجاع الانتقائي</p>
+
+<p align="center">
+  <img src="docs/screenshots/07-plan-start.png" width="240" alt="بداية الخطة">
+  <img src="docs/screenshots/08-about.png" width="240" alt="عن التطبيق">
 </p>
 <p dir="rtl" align="center">بداية الخطة · عن التطبيق</p>
-
-<p align="center">
-  <img src="docs/screenshots/07-backup.png" width="240" alt="النسخ الاحتياطي">
-  <img src="docs/screenshots/08-signin-failed.png" width="240" alt="مقدرناش نكمل تسجيل الدخول">
-</p>
-<p dir="rtl" align="center">النسخ الاحتياطي · «مقدرناش نكمل تسجيل الدخول» — جرّب تاني</p>
 
 <h2 dir="rtl" align="right">الخصوصية</h2>
 
