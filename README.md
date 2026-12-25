@@ -36,16 +36,15 @@
 <p dir="rtl" align="center">الإعدادات · النسخ الاحتياطي (مش مسجل)</p>
 
 <p align="center">
-  <img src="docs/screenshots/05-backup-in.png" width="240" alt="النسخ الاحتياطي — مسجل">
-  <img src="docs/screenshots/06-restore.png" width="240" alt="الاسترجاع الانتقائي">
+  <img src="docs/screenshots/05-restore.png" width="240" alt="الاسترجاع الانتقائي">
+  <img src="docs/screenshots/06-plan-start.png" width="240" alt="بداية الخطة">
 </p>
-<p dir="rtl" align="center">النسخ الاحتياطي (مسجل) · الاسترجاع الانتقائي</p>
+<p dir="rtl" align="center">الاسترجاع الانتقائي · بداية الخطة</p>
 
 <p align="center">
-  <img src="docs/screenshots/07-plan-start.png" width="240" alt="بداية الخطة">
-  <img src="docs/screenshots/08-about.png" width="240" alt="عن التطبيق">
+  <img src="docs/screenshots/07-about.png" width="240" alt="عن التطبيق">
 </p>
-<p dir="rtl" align="center">بداية الخطة · عن التطبيق</p>
+<p dir="rtl" align="center">عن التطبيق</p>
 
 <h2 dir="rtl" align="right">الخصوصية</h2>
 
