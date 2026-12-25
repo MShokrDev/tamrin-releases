@@ -25,3 +25,10 @@
 ## للتواصل
 
 mohamadshokr40@gmail.com
+
+## المصادر والتراخيص
+
+- Exercise data by RepDB (repdb.co)
+- صور التمارين في «الستايل ٣» من مكتبة workout-guide لـ Bryl Lim: github.com/bryllim/workout-guide
+- أوضاع الجسم من Everkinetic: github.com/everkinetic/data
+- الترخيص: CC BY-SA 4.0 — creativecommons.org/licenses/by-sa/4.0
