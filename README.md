@@ -5,8 +5,8 @@
 <h2 dir="rtl" align="right">أحدث نسخة</h2>
 
 <p dir="rtl" align="right">
-  <b>2.17.78</b> ·
-  <a href="https://github.com/MShokrDev/tamrin-releases/releases/download/v2.17.78/tamrin-2.17.78.apk">تحميل الـAPK مباشرة</a> ·
+  <b>2.17.79</b> ·
+  <a href="https://github.com/MShokrDev/tamrin-releases/releases/download/v2.17.79/tamrin-2.17.79.apk">تحميل الـAPK مباشرة</a> ·
   <a href="https://github.com/MShokrDev/tamrin-releases/releases">كل النسخ</a>
 </p>
 
@@ -14,7 +14,7 @@
 
 <ul dir="rtl" align="right">
   <li>خطط لكل يوم: تختار اليوم والموعد وترتب التمارين، والتطبيق ينبهك قبل الموعد.</li>
-  <li>٥٥٧ تمرين بالصور، مرتبة بالعضلة وبالأداة، مع بحث وفلتر.</li>
+  <li>٧١١ تمرين بالصور، مرتبة بالعضلة وبالأداة، مع بحث وفلتر.</li>
   <li>تسخين واسترتشات وكارديو في قسم لوحده.</li>
   <li>مؤقت راحة بين المجموعات.</li>
   <li>تسجيل الوزن لكل مجموعة، وبيتحفظ لكل تمرين فمش بتكتبه كل مرة.</li>
