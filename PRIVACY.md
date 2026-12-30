@@ -1,6 +1,6 @@
 # سياسة الخصوصية — تمريني
 
-آخر تحديث: ٢٥ ديسمبر ٢٠٢٦
+آخر تحديث: ٣٠ ديسمبر ٢٠٢٦
 
 تمريني تطبيق تمارين يعمل بدون إنترنت، وبياناتك محفوظة على جهازك. مفيش سيرفرات بتاعتنا ومفيش جمع بيانات.
 
@@ -29,6 +29,4 @@ mohamadshokr40@gmail.com
 ## المصادر والتراخيص
 
 - Exercise data by RepDB (repdb.co)
-- صور التمارين في «الستايل ٣» من مكتبة workout-guide لـ Bryl Lim: github.com/bryllim/workout-guide
-- أوضاع الجسم من Everkinetic: github.com/everkinetic/data
 - الترخيص: CC BY-SA 4.0 — creativecommons.org/licenses/by-sa/4.0
